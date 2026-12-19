@@ -1,6 +1,6 @@
 # 校医报销助手
 
-源码仓库：https://github.com/FengShiru/campus-medical-reimbursement-agent 。本仓库为私有仓库，下载者需要先获得访问权限。
+源码仓库：https://github.com/FengShiru/campus-medical-reimbursement-agent 。本仓库已公开，任何人均可直接访问和下载，无需登录或申请权限。
 
 为中关村校区学生提供报销前的材料准备、费用风险提示与补件管理。支持普通门诊、急诊、实习、休学及住院等情形。预检不等于正式审批，也不会自动投递或打款。
 
@@ -69,7 +69,7 @@ GitHub用于源码、文档、版本和下载。GitHub Pages只能用于静态�
 
 ## 发布前检查
 
-仓库应保留app、compose.yaml、规则PDF与README。不要上传真实病历、发票、密钥、.env、本机运行环境或浏览器数据。当前仓库为私有。
+仓库应保留app、compose.yaml、规则PDF与README。不要上传真实病历、发票、密钥、.env、本机运行环境或浏览器数据。当前仓库为公开仓库。
 
 
 
