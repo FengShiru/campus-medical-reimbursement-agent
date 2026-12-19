@@ -1,0 +1,21 @@
+# Never commit credentials, medical originals or local runtime
+.env
+.env.*
+!.env.example
+*.credential.json
+*.key
+*.pem
+.venv/
+.cross-venv/
+.runtime/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+uploads/
+private/
+local-data/
+*.log
+*.zip
+app/evaluation_fields_20261205/*.json
+app/portable-selftest-result.json

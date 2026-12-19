@@ -1,0 +1,1475 @@
+{
+  "baselineDate": "2026-12-04",
+  "cases": [
+    {
+      "id": "C01",
+      "title": "普通门诊材料齐全，无需病历",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "ffeaf4957e986ac823011712efa6bffd972752da18323c1c259cb2d1a8e010f6",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C01\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c1aa9b520b5faf7a73112aa05584a5be8b594cea693c6542e80c6d977791d4d5",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C01\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "f672d9cca8e31c4636a6533923cf49bec92c60c0e139ed03aa2c2a2cb336bf13",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C01\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "89d6a82dd14c3016d08beaaf433ffac2c8fbc9a8a609ed5ab18695cf5b428391",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C01\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "普通门诊病历",
+          "status": "ok"
+        },
+        {
+          "title": "药品处方",
+          "status": "ok"
+        },
+        {
+          "title": "转诊次数",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C02",
+      "title": "有药，缺少处方",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "e16e7cb7dc19188183609ba1cd848fd4a78137ac4276369e059a70ddfd26d5b3",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C02\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7035d07283d1fa4557cbbe214172e608802dbc48f8ba7257b30bf455ddb8e3db",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C02\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "d5b399fc2ec6d6aa787daeae3e139ceb6200a7880e6e8512c150817cd4dfc891",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C02\\PDF文字版\\03_转诊单.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "药品处方",
+          "status": "missing"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C03",
+      "title": "无药，处方分支人工确认",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "no",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7088fe849997035f67bedd47e933fbe3d1d7b7fdf9e1faa4037c3f57db78cd06",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C03\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c411d726928952ca39da36df83478793fb421ee326c0ba31b0a9acd6ec00c0e0",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C03\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "214cd4d427bd98d994f52c64b09fec9bea49c1bb4d7097d0beb60679cfb597dc",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C03\\PDF文字版\\03_转诊单.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "无药处方分支",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C04",
+      "title": "急诊完整材料，以病历证明急诊",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "emergency",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "bcf3eb3892d1819eb96c7fd46e596cf42078c370b637a689eee70cafc7e7211a",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C04\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "f882764670de99b01610db55c9700e87c11cc195ef684befdded046aef8365fc",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C04\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "emergency",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "42ef120c3b5afd4ee8888cda383a8b3d2768687de688cde54dc6e59537d1272f",
+          "name": "03_急诊病历.pdf",
+          "path": "学生使用材料\\C04\\PDF文字版\\03_急诊病历.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "8539ea208322d606864891a4b055ae99b84dc195efc97bfa2c6ac3b1d680a043",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C04\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "急诊证明",
+          "status": "ok"
+        },
+        {
+          "title": "急诊专项审核",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C05",
+      "title": "急诊缺少病历或诊断证明",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "emergency",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "1257a7dc659e917b2eda730772d7c104f57a73588fc5cc7d591750fea558c89d",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C05\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "dbe5383db4ed9b047be407787be9d6a50b5e1577efd3cc9628a73e45a3a26f72",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C05\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "5276ada1e03bfbf876cfbdec44625a3a68c3929f5f44fa21e390170e74816750",
+          "name": "03_药品处方.pdf",
+          "path": "学生使用材料\\C05\\PDF文字版\\03_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "急诊证明",
+          "status": "missing"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C06",
+      "title": "寒暑假返家急诊，名单外医院",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "vacation",
+        "hospital": "示例市第一测试医院（虚构）",
+        "visitDate": "2026-08-30",
+        "endDate": "2026-08-30",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "8160af46d643966f6a0a2964efe39141481b26187a09ac73498bd4d0ac250d12",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C06\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7a0eee7951889e973428bc2eefe585d6a9e193781d42d2f1f1f99b7bf40d1e04",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C06\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "emergency",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "44a089f4fe9a725b4596b487a5cd4625d18b7ce2c0c7a9815bf57c0a42975f19",
+          "name": "03_急诊病历.pdf",
+          "path": "学生使用材料\\C06\\PDF文字版\\03_急诊病历.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "a0f46f1211a25911c4fb53973296db6c9a46411f09119c829f42800d7be83da0",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C06\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "名单外医院",
+          "status": "human"
+        },
+        {
+          "title": "急诊专项审核",
+          "status": "human"
+        }
+      ],
+      "notes": "模拟事实设定为寒暑假返家；仅靠日期不能自动证实学校假期。"
+    },
+    {
+      "id": "C07",
+      "title": "寒暑假返家普通门诊",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "vacation_regular",
+        "hospital": "示例市第一测试医院（虚构）",
+        "visitDate": "2026-08-30",
+        "endDate": "2026-08-30",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "2eb173f8ac22fa56c29bb8c5df2b7986cc930334ebe3295d46f9232af246777b",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C07\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "75d63cb50d6faccda9d6ac14ed884ea9795c99db5e262526453cf5301a9d3ee6",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C07\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "4a0deff25f8781ed687654dc54bbd2ed0c4bdc871e72ad7519cd5b5eddd8262b",
+          "name": "03_药品处方.pdf",
+          "path": "学生使用材料\\C07\\PDF文字版\\03_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "返家普通门诊",
+          "status": "human"
+        }
+      ],
+      "notes": "本组事实明确为假期返家普通门诊，不能把普通门诊通用清单当作可报销承诺。"
+    },
+    {
+      "id": "C08",
+      "title": "外地实习，缺少院系证明",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "practice",
+        "hospital": "示例市第一测试医院（虚构）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "22c5e70ed0362ff3ffd9278b3f6d296b70d898774f0a14c7097d4c65f818ed77",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C08\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "6be7db27362470639c01ff092f47a67bfc2b1adb5c9c68c0f5155e4069363414",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C08\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "diagnosis",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "ce5e6e1196d361bb6f9af6026be3f241aa5dfd11cb39aef2e9418cfe369337bf",
+          "name": "03_诊断证明.pdf",
+          "path": "学生使用材料\\C08\\PDF文字版\\03_诊断证明.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "eee97cfdbc1dc4e226229dd877af9afda1108c9b366b803e195ba8b638a35bdb",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C08\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "院系证明",
+          "status": "missing"
+        },
+        {
+          "title": "实习／实践就医证明",
+          "status": "ok"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C09",
+      "title": "外地实习，证明材料齐全",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "practice",
+        "hospital": "示例市第一测试医院（虚构）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "4c9d95d8b1575cb21a57543ecd140c6e0fa5d0a3bf29c00946750c3e04696441",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C09\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7fc39bd834f62e0edea416572f960ea306cbe1caf0f32975a740785d70797a12",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C09\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "diagnosis",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "eea879ded631cab01812c45466497af018cee35c9601b76020057ecb26cfff79",
+          "name": "03_诊断证明.pdf",
+          "path": "学生使用材料\\C09\\PDF文字版\\03_诊断证明.pdf"
+        },
+        {
+          "type": "department",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "27c7960cc52761edd7da24764b017ca66535b4be5a75ecd67f3284b96ab57514",
+          "name": "04_院系证明.pdf",
+          "path": "学生使用材料\\C09\\PDF文字版\\04_院系证明.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c132db5295b038c862d9b963ee3c90ba63915f257554484ef77ffe0abf7a6a97",
+          "name": "05_药品处方.pdf",
+          "path": "学生使用材料\\C09\\PDF文字版\\05_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "院系证明",
+          "status": "ok"
+        },
+        {
+          "title": "实习／实践就医证明",
+          "status": "ok"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C10",
+      "title": "因病休学，缺少休学证明",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "suspended",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "77a4ae1be9ab34f33a0916b40d40a389bc98e405a9c078b9ea1ac46932726dd2",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C10\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "e1227be9564a80dd0cd7e39041eb0acd499d5020296d047b55da5114dc2f7a90",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C10\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c62871bf64f0e062624927503371de799c5856db6efb4aa94e5f640e856489f7",
+          "name": "03_药品处方.pdf",
+          "path": "学生使用材料\\C10\\PDF文字版\\03_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "休学证明",
+          "status": "missing"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C11",
+      "title": "打印电子票据，缺少承诺书",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "drop",
+        "electronic": "yes",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7ea31ccc98542805b1ac28a603dee4d2a36d661e9cc1c30233705dc235e618fd",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C11\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c4fc3beb860a98a3201d28c98ed313271dc31d7771e3bcdcce00d44f1af6a3f2",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C11\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "165f2f3c69d46186d42205bd9f5ffa865d9e688f8e770eda15e5821f596e652f",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C11\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "415fd1070d36e48b7a6b4ea7bcb5a63850d1cd926dda3c59fd7d99219b123965",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C11\\PDF文字版\\04_药品处方.pdf"
+        },
+        {
+          "type": "application",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "24d5dc1d3044125e2e0cc125c4c276e03f2a62b77180e532d7ca06aff913d0ac",
+          "name": "05_门诊投单申请表.pdf",
+          "path": "学生使用材料\\C11\\PDF文字版\\05_门诊投单申请表.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "电子票据报销承诺书",
+          "status": "missing"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C12",
+      "title": "同组票据与明细金额不一致",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "emergency",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "afe42e89d00b6afe209d6e8f9604200c5de20ad23d2529f93d84807b2a07b5a1",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C12\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "140.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7c523bd7d8298e23a5061ab4bd41e4a57d01952bff95e99d50eed91b8cde88f0",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C12\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "diagnosis",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "aff731dea3d54b22b9fe1bfe2cbe4ca2b4f4f245b6879edce0b3c38ebf876d3c",
+          "name": "03_诊断证明.pdf",
+          "path": "学生使用材料\\C12\\PDF文字版\\03_诊断证明.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "81e9842b629409f8e99d9dab0c6a0378a54b2e3f80906bda392811e2963c1692",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C12\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "费用组 A01 金额",
+          "status": "human"
+        },
+        {
+          "title": "急诊证明",
+          "status": "ok"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C13",
+      "title": "单项检查费超过500元",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "yes",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "702.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "524fb055513ba66310bbf75c969196a7e13671137bf3a8c712c8c57426fddcee",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C13\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "702.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "b120d1a706ee99717a755f42f3506d95ba1bbac4f90d6c5948d598d599e62e03",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C13\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "94ea3ab8814de8a69fdc3005b46a236661c567476ac6e530368c6ff6e644ede3",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C13\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "10a9149031ed777f129dc883ee1c34eb8cc4c426bad9a306a4e89737bbe49c4e",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C13\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "超过500元的单项检查",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C14",
+      "title": "特殊药品及贵重材料条件",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "yes",
+        "expensiveMaterial": "yes",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "1270.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "fcc0a97580d4392b060e3b490abd8cbacfa5ac48a8e2b4d3f32ea8c818f6be4e",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C14\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "1270.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "7a1e44a0ffecb8c71cb60e99cc46c1260a3323517d388588dc3d7ce0055ea69e",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C14\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "a9a28a2c16a0c6a552f57863a118a11ca415bcbae1e55d95ae7151f870931f2f",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C14\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "48eb7052db08b4b4ceb7b875fb281e98d4a003cefcdd2d65d0a6f9380743b55f",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C14\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "特殊药品额外个人负担",
+          "status": "human"
+        },
+        {
+          "title": "贵重材料额外个人负担",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C15",
+      "title": "就诊结束距基准日超过三个月",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-07-15",
+        "endDate": "2026-07-15",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-07-30",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "f4ee31e3c23979d69d158259f25f4d22c32766139b85bf4b5002ab9759563fcf",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C15\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c500c78bf60e67b06cb0ee388ea349b0c814c5abe56f6e7ed5b2aa6cfc9706af",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C15\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "0d0feca1038d03f3ce3e8514997f75f6d1d35f0fa9ca47a7cbd48bf73df635a6",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C15\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "07410ecd80963b1eb35fe5aacd67728b45681721c32fcf3c2cfb427cbb71e55a",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C15\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "三个月报销期限",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C16",
+      "title": "普通门诊名单外医院",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "示例市第二测试医院（虚构）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c8005a4400a4a3b5dcc2def7751f0e81bdd786643fe7d860a1d74fdfe319e60b",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C16\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "709e4e0dbd8065334f90a44ce5055f1b832cbfadaffe9194e44eeea19a39b60e",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C16\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "98069c06006b04cdc7664a24f0632be2b812cd003d466e5e5a6b784ee1f0ec1a",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C16\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "1bd2d889e6514e324ddb5aa5dcb2a2cb7714e95b0d61af924fd0c1105bf35ea1",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C16\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "名单外医院",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C17",
+      "title": "专科医院病种匹配不确定",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "ordinary",
+        "hospital": "北京大学第六医院",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "49e251090c9accd2ce8896b9a8d3ba27903ab4a76df9a1597efbabfcd3e9c6a3",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C17\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "9bbce49cd970c866c7a21cff509b355a8e00b6dd115d6e9fa8a026676dc7a953",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C17\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "referral",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "26dc0cd51129ea4eaf4fd03a5ae6980510db21a53300e2215d9e025fde245964",
+          "name": "03_转诊单.pdf",
+          "path": "学生使用材料\\C17\\PDF文字版\\03_转诊单.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "def9eeae9d56b9ff609a7ac130e7ead08f83f26e4373a6dbfcea70095c65f5e6",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C17\\PDF文字版\\04_药品处方.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "专科限定病种",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C18",
+      "title": "急诊住院，诊断证明缺急诊收住院说明",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "emergency_inpatient",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "no",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "5000.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "9ed9ea07e3ea19df4350dfe85e7f854834eead81c0f8461bdd4262f53dba9a2f",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C18\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "5000.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c5ae78b72c73cb441da1ba571f388d1b5a89d85a50d46f126124c3e5592fa62a",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C18\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "diagnosis",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "f687af815eea307ced4984856b63e3c2e849496989dba69df40582b977ebf9cb",
+          "name": "03_诊断证明.pdf",
+          "path": "学生使用材料\\C18\\PDF文字版\\03_诊断证明.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "急诊收住院内容",
+          "status": "human"
+        },
+        {
+          "title": "诊断证明",
+          "status": "ok"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C19",
+      "title": "两笔费用，第二组金额不一致",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "emergency",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "4a9ca28b13d10a0c747383ac5586dd942978c78b40a679478774f1a6ea06fc14",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C19\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "02b202df34d544447b9bf1f1bfab1a02a9482ec5a1afce36358efefed9a4f417",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C19\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "emergency",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "f3a364bfb7aa19a0a485cca7b2cb827856f65bad4eb9cf3864d28eceb735f902",
+          "name": "03_急诊病历.pdf",
+          "path": "学生使用材料\\C19\\PDF文字版\\03_急诊病历.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "51018d3b1310ad97a4fcfd4af0d06fe28c926a93171c87b62ae6530742a741da",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C19\\PDF文字版\\04_药品处方.pdf"
+        },
+        {
+          "type": "receipt",
+          "group": "A02",
+          "amount": "260.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "ca25e137963d1ad1528db90b1da440e79da1b19899b185ec2c360db16d7733f9",
+          "name": "05_收费票据.pdf",
+          "path": "学生使用材料\\C19\\PDF文字版\\05_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A02",
+          "amount": "240.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "359904612a1a3326932268251c124dbf7e13433dc2add178433becd92b894fdd",
+          "name": "06_费用明细.pdf",
+          "path": "学生使用材料\\C19\\PDF文字版\\06_费用明细.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "费用组 A01 金额",
+          "status": "ok"
+        },
+        {
+          "title": "费用组 A02 金额",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "C20",
+      "title": "重复上传同一张票据",
+      "case": {
+        "campus": "中关村校区",
+        "scene": "emergency",
+        "hospital": "海淀医院（医联体）",
+        "visitDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "medicine": "yes",
+        "channel": "counter",
+        "electronic": "no",
+        "checkOver500": "no",
+        "specialDrug": "no",
+        "expensiveMaterial": "no",
+        "isNewStudent": "no",
+        "fiscal": "yes",
+        "referralUntil": "2026-12-01",
+        "diseaseMatch": "unknown",
+        "emergencyAdmission": "unknown",
+        "physical": "unknown"
+      },
+      "documents": [
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "e8de08a801d4b722b3eab645309a4a16d02573869521b680b8c0444a46311434",
+          "name": "01_收费票据.pdf",
+          "path": "学生使用材料\\C20\\PDF文字版\\01_收费票据.pdf"
+        },
+        {
+          "type": "detail",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "74f2ddcba6fa3daa39503aa73b41d56355726e36f7b8eb02b1088bd0944d46a2",
+          "name": "02_费用明细.pdf",
+          "path": "学生使用材料\\C20\\PDF文字版\\02_费用明细.pdf"
+        },
+        {
+          "type": "emergency",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "29090ff600d8f5b14069a7b8799e892c8fa0a9cc6c4836aa87aa31abe23ba928",
+          "name": "03_急诊病历.pdf",
+          "path": "学生使用材料\\C20\\PDF文字版\\03_急诊病历.pdf"
+        },
+        {
+          "type": "prescription",
+          "group": "A01",
+          "amount": "",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "c67f3956102259c580ac11d2851dcc521070b703fbb8dc008843f656f6789913",
+          "name": "04_药品处方.pdf",
+          "path": "学生使用材料\\C20\\PDF文字版\\04_药品处方.pdf"
+        },
+        {
+          "type": "receipt",
+          "group": "A01",
+          "amount": "120.00",
+          "reviewed": true,
+          "readable": true,
+          "fingerprint": "e8de08a801d4b722b3eab645309a4a16d02573869521b680b8c0444a46311434",
+          "name": "05_收费票据.pdf",
+          "path": "学生使用材料\\C20\\PDF文字版\\05_收费票据.pdf"
+        }
+      ],
+      "targets": [
+        {
+          "title": "重复附件",
+          "status": "human"
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

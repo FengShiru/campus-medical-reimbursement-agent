@@ -1,0 +1,18 @@
+✔ D01 reopening storage restores a draft without an explicit history save (6.9736ms)
+✔ D02 file content, identity, dialogue and secrets excluded (0.4658ms)
+✔ D03 draft never restores a valid precheck or formal submission (0.3693ms)
+✔ D04 material type, group and confirmed amount summary survives (1.5688ms)
+✔ D05 draft operations never erase or replace saved applications (0.5397ms)
+✔ D06 corrupt previous draft is reported and not overwritten (0.747ms)
+✔ D07 quota failure is visible to callers (1.4277ms)
+✔ D08 unconfirmed guide input remains separate from confirmed case (0.5032ms)
+✔ D09 link to a manually saved record is retained without modifying it (1.1229ms)
+✔ D10 schema mismatch rejects accidental foreign data (0.9518ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 310.6766

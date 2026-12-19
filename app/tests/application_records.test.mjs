@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {RECORDS_KEY,makeApplicationRecord,loadApplicationRecords,saveApplicationRecord,removeApplicationRecord} from '../public/engine.js';
+const storage=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)};};
+const record=(id='id-1',extra={})=>makeApplicationRecord({case:{campus:'中关村校区',scene:'emergency',hospital:'模拟医院'},documents:[{type:'prescription',name:'PRIVATE_FILENAME',text:'PRIVATE_OCR',url:'blob:PRIVATE',group:'A',amount:'12',reviewed:true,readable:true}],result:{status:'需人工确认',ruleVersion:'v1.1',createdAt:'2026-12-04T01:00:00Z',checks:[{id:'R043',title:'急诊专项审核',status:'human',detail:'PRIVATE_DETAIL'}]},dirty:false,chatHistory:'PRIVATE_CHAT',apiKey:'PRIVATE_KEY',...extra},{id,title:'测试申请',now:'2026-12-04T01:00:00Z'});
+test('R01 explicit saved record survives a new read',()=>{const s=storage();saveApplicationRecord(s,record());assert.equal(loadApplicationRecords(s)[0].case.scene,'emergency');});
+test('R02 originals, filenames, OCR, dialogue, credentials and detailed tool text are excluded',()=>{const r=JSON.stringify(record());assert.ok(!r.includes('PRIVATE'));assert.ok(!r.includes('blob:'));});
+test('R03 history cannot claim formal approval or completed handoff',()=>{const r=record();assert.equal(r.formalSubmission,false);assert.equal(r.handoffCompleted,false);});
+test('R04 changing current snapshot omits stale historical check',()=>{assert.equal(record('x',{dirty:true}).lastCheck,null);});
+test('R05 unconfirmed changed candidate omits stale historical check',()=>{assert.equal(record('x',{pending:{scene:'inpatient'}}).lastCheck,null);});
+test('R06 update by ID replaces instead of duplicating',()=>{const s=storage();saveApplicationRecord(s,record());saveApplicationRecord(s,{...record(),title:'新名称'});assert.equal(loadApplicationRecords(s).length,1);assert.equal(loadApplicationRecords(s)[0].title,'新名称');});
+test('R07 delete affects only the selected history record',()=>{const s=storage();s.setItem('other-app','keep');saveApplicationRecord(s,record('a'));saveApplicationRecord(s,record('b'));removeApplicationRecord(s,'a');assert.deepEqual(loadApplicationRecords(s).map(r=>r.id),['b']);assert.equal(s.getItem('other-app'),'keep');});
+test('R08 corrupt JSON is reported without silently overwriting it',()=>{const s=storage();s.setItem(RECORDS_KEY,'broken');assert.throws(()=>saveApplicationRecord(s,record()));assert.equal(s.getItem(RECORDS_KEY),'broken');});
+test('R09 quota or storage failure is surfaced instead of reporting success',()=>{const s=storage();s.setItem=()=>{throw Error('quota')};assert.throws(()=>saveApplicationRecord(s,record()),/保存失败/);});
+test('R10 schema mismatch cannot be mistaken for a valid saved application',()=>{const s=storage();s.setItem(RECORDS_KEY,JSON.stringify([{schemaVersion:99,id:'x'}]));assert.throws(()=>loadApplicationRecords(s));});
+test('R11 metadata stays historical after storage round trip',()=>{const s=storage();saveApplicationRecord(s,record());const r=loadApplicationRecords(s)[0];assert.equal(r.materials[0].wasReviewed,true);assert.equal(r.lastCheck.checks[0].status,'human');assert.equal(r.lastCheck.createdAt,'2026-12-04T01:00:00Z');});
+test('R12 more than 50 records is rejected without erasing existing records',()=>{const s=storage();for(let i=0;i<50;i++)saveApplicationRecord(s,record('id-'+i));assert.throws(()=>saveApplicationRecord(s,record('extra')),/50/);assert.equal(loadApplicationRecords(s).length,50);});
+test('R13 duplicate IDs are treated as corruption, not an ambiguous update',()=>{const s=storage();s.setItem(RECORDS_KEY,JSON.stringify([record(),record()]));assert.throws(()=>loadApplicationRecords(s));});

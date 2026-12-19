@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {evaluate,materialVisualState} from '../public/engine.js';
+const base={campus:'中关村校区',hospital:'北医三院',scene:'emergency'};
+const run=docs=>evaluate(base,docs,[],new Date('2026-12-06T12:00:00Z'));
+test('V01 loading takes precedence over old confirmation',()=>assert.equal(materialVisualState({loading:true,reviewed:true,readable:true}).key,'loading'));
+test('V02 checked means known type and both applicant confirmations',()=>{assert.equal(materialVisualState({type:'receipt',reviewed:true,readable:true}).key,'checked');assert.notEqual(materialVisualState({type:'unknown',reviewed:true,readable:true}).key,'checked');});
+test('V03 failed text extraction has an explicit manual route',()=>assert.equal(materialVisualState({method:'待人工确认',text:''}).key,'manual'));
+test('V04 extracted but unconfirmed document is pending',()=>assert.equal(materialVisualState({type:'receipt',text:'收费票据'}).key,'pending'));
+test('V05 hospital comparison carries exact confirmed values',()=>{const x=run([{hospital:'海淀医院（医联体）',hospitalConfirmed:true}]).checks.find(x=>x.comparison);assert.deepEqual(x.comparison,{kind:'hospital',leftLabel:'本次表单',left:'北医三院',rightLabel:'材料已确认',right:'海淀医院（医联体）'});});
+test('V06 amount comparison preserves group totals and absolute cents',()=>{const x=run([{type:'receipt',reviewed:true,group:'A01',amount:'186.50'},{type:'detail',reviewed:true,group:'A01',amount:'196.50'}]).checks.find(x=>x.comparison?.kind==='amount');assert.equal(x.comparison.left,'186.50');assert.equal(x.comparison.right,'196.50');assert.equal(x.comparison.difference,'10.00');assert.equal(x.comparison.group,'A01');assert.equal(x.status,'human');});
+test('V07 equal amounts have no conflict card',()=>assert.ok(!run([{type:'receipt',reviewed:true,group:'A',amount:'120'},{type:'detail',reviewed:true,group:'A',amount:'120'}]).checks.some(x=>x.comparison?.kind==='amount')));
+test('V08 missing counterpart cannot invent a difference',()=>assert.ok(!run([{type:'receipt',reviewed:true,group:'A',amount:'120'}]).checks.some(x=>x.comparison?.kind==='amount')));
+test('V09 unconfirmed hospital does not receive confirmed comparison metadata',()=>assert.ok(!run([{hospital:'海淀医院',hospitalConfirmed:false}]).checks.some(x=>x.comparison?.kind==='hospital')));

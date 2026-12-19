@@ -1,0 +1,5 @@
+{
+  "release": "R1-cross-platform",
+  "scope": "localhost; Windows portable, macOS/Linux native launchers and Docker",
+  "baseline": "same release with expense block disabled; controlled ablation"
+}

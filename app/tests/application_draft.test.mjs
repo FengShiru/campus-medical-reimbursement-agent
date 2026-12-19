@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {DRAFT_KEY,RECORDS_KEY,makeApplicationDraft,loadApplicationDraft,saveApplicationDraft} from '../public/engine.js';
+const storage=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)}};
+const draft=()=>makeApplicationDraft({case:{hospital:'海淀医院（医联体）',scene:'emergency'},documents:[{type:'receipt',group:'A01',amount:'120.00',name:'PRIVATE_FILE',text:'PRIVATE_OCR',fields:{patientName:'PRIVATE_NAME'},url:'blob:PRIVATE'}],result:{checks:[],status:'通过'},chat:'PRIVATE_CHAT'},{title:'测试草稿',linkedRecordId:'saved-id',step:4,guideDraft:{medicine:'yes',apiKey:'PRIVATE_KEY'}});
+test('D01 reopening storage restores a draft without an explicit history save',()=>{const s=storage();saveApplicationDraft(s,draft());assert.equal(loadApplicationDraft(s).record.case.scene,'emergency');});
+test('D02 file content, identity, dialogue and secrets excluded',()=>assert.ok(!JSON.stringify(draft()).includes('PRIVATE')));
+test('D03 draft never restores a valid precheck or formal submission',()=>{const d=draft();assert.equal(d.record.lastCheck,null);assert.equal(d.record.formalSubmission,false);assert.equal(d.step,2);});
+test('D04 material type, group and confirmed amount summary survives',()=>{const s=storage();saveApplicationDraft(s,draft());assert.deepEqual(loadApplicationDraft(s).record.materials[0],{type:'receipt',group:'A01',amount:'120.00',wasReviewed:false});});
+test('D05 draft operations never erase or replace saved applications',()=>{const s=storage();s.setItem(RECORDS_KEY,'kept');saveApplicationDraft(s,draft());s.removeItem(DRAFT_KEY);assert.equal(s.getItem(RECORDS_KEY),'kept');});
+test('D06 corrupt previous draft is reported and not overwritten',()=>{const s=storage();s.setItem(DRAFT_KEY,'broken');assert.throws(()=>saveApplicationDraft(s,draft()));assert.equal(s.getItem(DRAFT_KEY),'broken');});
+test('D07 quota failure is visible to callers',()=>{const s=storage();s.setItem=()=>{throw Error('quota')};assert.throws(()=>saveApplicationDraft(s,draft()),/自动保存失败/);});
+test('D08 unconfirmed guide input remains separate from confirmed case',()=>{const d=draft();assert.equal(d.guideDraft.medicine,'yes');assert.equal(d.record.case.medicine,'');assert.ok(!Object.hasOwn(d.guideDraft,'apiKey'));});
+test('D09 link to a manually saved record is retained without modifying it',()=>{const s=storage();saveApplicationDraft(s,draft());assert.equal(loadApplicationDraft(s).linkedRecordId,'saved-id');});
+test('D10 schema mismatch rejects accidental foreign data',()=>{const s=storage();s.setItem(DRAFT_KEY,JSON.stringify({version:2}));assert.throws(()=>loadApplicationDraft(s));});

@@ -1,0 +1,8 @@
+services:
+  assistant:
+    build: ./app
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - "./学生报销医药费规则.pdf:/opt/reimbursement/学生报销医药费规则.pdf:ro"
+    restart: "no"

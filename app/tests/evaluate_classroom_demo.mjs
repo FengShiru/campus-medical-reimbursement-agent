@@ -1,0 +1,16 @@
+import fs from 'node:fs';import {evaluate,detectType,extractMaterialFields} from '../public/engine.js';
+const root='课堂展示/课堂演示材料_20261205/';const sources=JSON.parse(fs.readFileSync(root+'生成文本校验_勿上传.json'));const db=JSON.parse(fs.readFileSync('public/rules.json'));
+const types=['receipt','detail','emergency','prescription','application','commitment'];
+const docs=sources.map((s,i)=>{const type=detectType(s.text);if(type!==types[i])throw Error(s.file+' type');const fields=extractMaterialFields(s.text,type,db.hospitals);for(const k of ['hospital','patientName','visitDate']){const expected={hospital:'海淀医院（医联体）',patientName:'林予安',visitDate:'2026-12-03'}[k];if(fields[k].value!==expected)throw Error(s.file+' '+k+'='+fields[k].value);}for(const f of Object.values(fields))f.confirmed=!!f.value;return {type,fields,reviewed:true,readable:true,group:'A01',amount:fields.amount.value};});
+const base={campus:'中关村校区',hospital:'北医三院',scene:'emergency',visitDate:'2026-12-03',endDate:'2026-12-03',medicine:'yes',channel:'drop',electronic:'yes',fiscal:'yes',checkOver500:'no',specialDrug:'no',expensiveMaterial:'no',isNewStudent:'no'};
+const run=(c,ds)=>evaluate(c,ds,db.hospitals,new Date('2026-12-06T12:00:00Z'));
+const firstDocs=docs.filter(x=>x.type!=='prescription');
+const fixedText=JSON.parse(fs.readFileSync(root+'第三轮修复_正确明细/正确明细提取文本_勿上传.json')).text;
+const fields=extractMaterialFields(fixedText,'detail',db.hospitals);for(const f of Object.values(fields))f.confirmed=!!f.value;
+const fixedDocs=docs.map(d=>d.type==='detail'?{...d,fields,amount:fields.amount.value}:d);
+const rounds=[{label:'错选医院＋缺处方＋金额不一致',result:run(base,firstDocs)},{label:'改正医院，仍缺处方及金额不一致',result:run({...base,hospital:'海淀医院（医联体）'},firstDocs)},{label:'补齐处方，金额仍不一致',result:run({...base,hospital:'海淀医院（医联体）'},docs)},{label:'替换正确明细，仅保留急诊人工审核',result:run({...base,hospital:'海淀医院（医联体）'},fixedDocs)}];
+const mismatch=r=>r.result.checks.filter(x=>x.title.includes('医院一致性')&&x.status==='human').length;
+if(docs.find(d=>d.type==='receipt').amount!=='186.50'||docs.find(d=>d.type==='detail').amount!=='196.50'||fields.amount.value!=='186.50')throw Error('Amount mismatch fixture not applied');
+if(mismatch(rounds[0])!==5||rounds[0].result.counts.missing!==1||rounds[0].result.counts.human!==7||mismatch(rounds[1])!==0||rounds[1].result.counts.missing!==1||rounds[1].result.counts.human!==2||rounds[2].result.counts.missing!==0||rounds[2].result.counts.human!==2||rounds[3].result.counts.human!==1)throw Error('Demo outcome mismatch');
+fs.writeFileSync(root+'四轮预检预期与实测_勿上传.json',JSON.stringify({version:'hospital1-multi-error',notes:'同一案例的四轮本地规则实测，字段已模拟用户确认；不是OCR或付费模型实测。',rounds},null,2));
+console.log(JSON.stringify(rounds.map(r=>({label:r.label,counts:r.result.counts,hospitalMismatches:mismatch(r)}))));

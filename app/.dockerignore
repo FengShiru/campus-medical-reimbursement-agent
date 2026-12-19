@@ -1,0 +1,7 @@
+.runtime
+.venv
+.cross-venv
+__pycache__
+**/__pycache__
+*.credential.json
+tests

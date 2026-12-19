@@ -1,0 +1,2499 @@
+[
+  {
+    "id": "A01",
+    "title": "普通门诊：材料已核对，仍需核查转诊次数",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A02",
+    "title": "同一申请仅把收费票据改为待核对",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": false,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [
+        "R024"
+      ],
+      "human": [
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A03",
+    "title": "急诊：缺药品处方",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "emergency",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟diagnosis",
+        "type": "diagnosis",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [
+        "R027"
+      ],
+      "human": [
+        "R043"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A04",
+    "title": "外地实习：院系证明缺失",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "practice",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟diagnosis",
+        "type": "diagnosis",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [
+        "R051"
+      ],
+      "human": []
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A05",
+    "title": "外地实习：特殊证明齐全",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "practice",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟diagnosis",
+        "type": "diagnosis",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟department",
+        "type": "department",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": []
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A06",
+    "title": "因病休学：休学证明齐全",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "suspended",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟suspension",
+        "type": "suspension",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": []
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A07",
+    "title": "转诊住院：无须统一追加门诊处方",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "inpatient",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟diagnosis",
+        "type": "diagnosis",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A08",
+    "title": "急诊住院：证明内容尚未确认",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "emergency_inpatient",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "unknown",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟diagnosis",
+        "type": "diagnosis",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R034",
+        "R043"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A09",
+    "title": "寒暑假返家急诊",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "vacation",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟emergency",
+        "type": "emergency",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R049"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A10",
+    "title": "寒暑假返家普通门诊：原则不予报销",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "vacation_regular",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R050"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A11",
+    "title": "打印电子票据：缺报销承诺书",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "yes",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [
+        "R017"
+      ],
+      "human": [
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A12",
+    "title": "医院与金额双重矛盾",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "北医三院",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00",
+        "hospital": "海淀医院（医联体）",
+        "hospitalConfirmed": true
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "140",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R004",
+        "R025",
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A13",
+    "title": "无药：需人工核查处方要求",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "no",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R027",
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A14",
+    "title": "特殊药品及贵重材料，不估算到账款",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "yes",
+      "expensiveMaterial": "yes",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R044",
+        "R047",
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A15",
+    "title": "单项检查超过500元",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "yes",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R043",
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "A16",
+    "title": "新生校外转诊，体检未确认",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "yes",
+      "physical": "unknown",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n血常规 20.00\n检查费 100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [
+        "R009",
+        "R006"
+      ]
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B01",
+    "title": "费用风险：挂号费10.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n挂号费10.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R052"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B02",
+    "title": "费用风险：特需医事服务费200.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n特需医事服务费200.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R053"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B03",
+    "title": "费用风险：体检费180.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n体检费180.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R054"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B04",
+    "title": "费用风险：美容注射300.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n美容注射300.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R055"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B05",
+    "title": "费用风险：中药煎药费5.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n中药煎药费5.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R052"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B06",
+    "title": "费用风险：医疗咨询费20.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n医疗咨询费20.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R053"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B07",
+    "title": "费用风险：疫苗接种费80.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n疫苗接种费80.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R054"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B08",
+    "title": "费用风险：正畸治疗600.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n正畸治疗600.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R061"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B09",
+    "title": "费用风险：磁疗背心100.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n磁疗背心100.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R057"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B10",
+    "title": "费用风险：会诊费80.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n会诊费80.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R052"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B11",
+    "title": "费用风险：交通事故造成伤残费用",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n交通事故造成伤残费用"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R058"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "B12",
+    "title": "费用风险：医保目录外药品80.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "费用明细\n医保目录外药品80.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [
+        "R060"
+      ],
+      "missing": [],
+      "human": [
+        "R006"
+      ],
+      "metric": "risk"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C01",
+    "title": "避免误判：普通医事服务费50.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "普通医事服务费50.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C02",
+    "title": "避免误判：血常规20.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "血常规20.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C03",
+    "title": "避免误判：未收挂号费",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "未收挂号费"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C04",
+    "title": "避免误判：挂号费0.00元",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "挂号费0.00元"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C05",
+    "title": "避免误判：科室：美容科",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "科室：美容科"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C06",
+    "title": "避免误判：科室：体检中心",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "科室：体检中心"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C07",
+    "title": "避免误判：非特需门诊",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "非特需门诊"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "C08",
+    "title": "避免误判：挂号费-10.00",
+    "case": {
+      "campus": "中关村校区",
+      "scene": "ordinary",
+      "hospital": "海淀医院（医联体）",
+      "visitDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "medicine": "yes",
+      "channel": "counter",
+      "electronic": "no",
+      "fiscal": "yes",
+      "referralUntil": "2026-12-10",
+      "checkOver500": "no",
+      "specialDrug": "no",
+      "expensiveMaterial": "no",
+      "isNewStudent": "no",
+      "physical": "yes",
+      "emergencyAdmission": "yes",
+      "diseaseMatch": "yes"
+    },
+    "documents": [
+      {
+        "name": "模拟receipt",
+        "type": "receipt",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "收费票据 合计120.00"
+      },
+      {
+        "name": "模拟detail",
+        "type": "detail",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "120.00",
+        "text": "挂号费-10.00"
+      },
+      {
+        "name": "模拟referral",
+        "type": "referral",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      },
+      {
+        "name": "模拟prescription",
+        "type": "prescription",
+        "reviewed": true,
+        "readable": true,
+        "group": "A01",
+        "amount": "",
+        "text": ""
+      }
+    ],
+    "expected": {
+      "feeIds": [],
+      "missing": [],
+      "human": [],
+      "metric": "clear"
+    },
+    "synthetic": true
+  }
+]
